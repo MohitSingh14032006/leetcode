@@ -5,21 +5,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/MohitSingh14032006/leetcode/tree/master/0112-path-sum) |
 | [0700-search-in-a-binary-search-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/MohitSingh14032006/leetcode/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/MohitSingh14032006/leetcode/tree/master/0112-path-sum) |
 | [0938-range-sum-of-bst](https://github.com/MohitSingh14032006/leetcode/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/MohitSingh14032006/leetcode/tree/master/0112-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/MohitSingh14032006/leetcode/tree/master/0112-path-sum) |
 | [0700-search-in-a-binary-search-tree](https://github.com/MohitSingh14032006/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/MohitSingh14032006/leetcode/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
