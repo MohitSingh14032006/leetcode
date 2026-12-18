@@ -15,7 +15,7 @@ public:
         if(root == nullptr){
             return true;
         }
-        return isMirror(root->left,root->right) && isMirror(root->right,root->left);
+        return isMirror(root->left,root->right);
     }
 
     bool isMirror(TreeNode* left, TreeNode* right){
